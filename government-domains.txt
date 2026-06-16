@@ -1,0 +1,698 @@
+# Pi-hole compatible list of official government domains
+# Format: plain domain, one per line (Pi-hole ignores leading IPs)
+# Lines starting with # are comments and are stripped by Pi-hole
+# Use as whitelist (allowlist) to ensure government sites are never blocked
+# Last updated: 2026-06-16
+#
+# Source: https://en.wikipedia.org/wiki/.gov and official government portals
+# Includes second-level government domains (gov.xx, gob.xx, gouv.xx, etc.)
+# and notable official government agency domains per country.
+#
+# NOTE: Adding *.gov.xx as a domain blocks/allows all subdomains automatically.
+# ============================================================
+
+# ============================================================
+# NORDIC COUNTRIES
+# ============================================================
+
+# Norway (NO)
+regjeringen.no
+stortinget.no
+skatteetaten.no
+nav.no
+politiet.no
+domstol.no
+forsvarsdep.no
+forsvaret.no
+fhi.no
+helsedirektoratet.no
+helsenorge.no
+utenriksdepartementet.no
+justisdep.no
+kommunaldep.no
+arbeidsdep.no
+barne-likestillingsdep.no
+finansdep.no
+naeringsdep.no
+kunnskapsdep.no
+kulturdep.no
+olje-energidep.no
+landbruksdep.no
+klima-miljoedep.no
+samferdselsdep.no
+statsministerens-kontor.no
+ssb.no
+nbim.no
+norges-bank.no
+altinn.no
+udi.no
+une.no
+brreg.no
+toll.no
+difi.no
+dfo.no
+patentstyret.no
+konkurransetilsynet.no
+datatilsynet.no
+nkom.no
+sivilombudsmannen.no
+riksrevisjonen.no
+lovdata.no
+kriminalomsorgen.no
+pst.no
+e-tjenesten.no
+nsm.no
+
+# Sweden (SE)
+gov.se
+riksdagen.se
+regeringen.se
+forsvarsmakten.se
+polisen.se
+skatteverket.se
+migrationsverket.se
+arbetsformedlingen.se
+forsakringskassan.se
+pensionsmyndigheten.se
+csn.se
+domstol.se
+ekobrottsmyndigheten.se
+kriminalvarden.se
+tullverket.se
+transportstyrelsen.se
+naturvardsverket.se
+lansstyrelsen.se
+scb.se
+riksbanken.se
+finansinspektionen.se
+konkurrensverket.se
+datainspektionen.se
+imy.se
+upphandlingsmyndigheten.se
+myndigheten.se
+msb.se
+sapo.se
+must.se
+fmv.se
+foi.se
+
+# Denmark (DK)
+denmark.dk
+ft.dk
+stm.dk
+politi.dk
+skat.dk
+skattestyrelsen.dk
+domstol.dk
+forsvaret.dk
+retsinformation.dk
+borger.dk
+virk.dk
+dst.dk
+nationalbanken.dk
+datatilsynet.dk
+konkurrencestyrelsen.dk
+styrelsen.dk
+sum.dk
+uvm.dk
+um.dk
+mfvm.dk
+ufm.dk
+em.dk
+fm.dk
+jm.dk
+im.dk
+bm.dk
+mim.dk
+trm.dk
+efkm.dk
+
+# Finland (FI)
+gov.fi
+eduskunta.fi
+valtioneuvosto.fi
+poliisi.fi
+vero.fi
+kela.fi
+dvv.fi
+tulli.fi
+puolustusvoimat.fi
+oikeus.fi
+stat.fi
+suomi.fi
+patentti-ja-rekisterihallitus.fi
+kilpailu-ja-kuluttajavirasto.fi
+finanssivalvonta.fi
+tietosuoja.fi
+avi.fi
+ely-keskus.fi
+traficom.fi
+
+# Iceland (IS)
+government.is
+althingi.is
+stjornarradid.is
+logreglan.is
+skatturinn.is
+landlaeknir.is
+utl.is
+hagstofa.is
+sedlabanki.is
+
+# ============================================================
+# REST OF EUROPE
+# ============================================================
+
+# United Kingdom (GB)
+gov.uk
+gov.scot
+gov.wales
+senedd.wales
+parliament.uk
+parliament.scot
+niassembly.gov.uk
+gov.gg
+gov.je
+gov.im
+gov.ai
+gov.bm
+gov.vg
+gov.ky
+gov.fk
+gov.tc
+
+# Germany (DE)
+gov.de
+bundesregierung.de
+bundestag.de
+bundesrat.de
+bmi.bund.de
+bmj.de
+bmf.bund.de
+bmwi.de
+bmvj.de
+bmg.bund.de
+bmas.de
+bundeswehr.de
+polizei.de
+bundeskriminalamt.de
+verfassungsschutz.de
+bnd.de
+mad.de
+zoll.de
+bundesanzeiger.de
+destatis.de
+bundesbank.de
+bafin.de
+
+# France (FR)
+gouv.fr
+assemblee-nationale.fr
+senat.fr
+elysee.fr
+gouvernement.fr
+education.gouv.fr
+sante.gouv.fr
+defense.gouv.fr
+interieur.gouv.fr
+economie.gouv.fr
+justice.gouv.fr
+diplomatie.gouv.fr
+culture.gouv.fr
+agriculture.gouv.fr
+ecologie.gouv.fr
+travail-emploi.gouv.fr
+enseignementsup-recherche.gouv.fr
+impots.gouv.fr
+ameli.fr
+securite-sociale.fr
+service-public.fr
+legifrance.gouv.fr
+data.gouv.fr
+insee.fr
+banque-france.fr
+
+# Netherlands (NL)
+gov.nl
+government.nl
+rijksoverheid.nl
+tweedekamer.nl
+eerstekamer.nl
+rechtspraak.nl
+defensie.nl
+politie.nl
+belastingdienst.nl
+cbs.nl
+dnb.nl
+afm.nl
+cbpweb.nl
+
+# Belgium (BE)
+gov.be
+fgov.be
+belgium.be
+senate.be
+lachambre.be
+dekamer.be
+ejustice.fgov.be
+mi-is.be
+nbb.be
+fsma.be
+
+# Spain (ES)
+gob.es
+administracion.gob.es
+congreso.es
+senado.es
+poderjudicial.es
+ejercito.defensa.gob.es
+policia.es
+agenciatributaria.es
+sepe.gob.es
+ine.es
+bde.es
+cnmv.es
+aepd.es
+
+# Italy (IT)
+gov.it
+senato.it
+camera.it
+quirinale.it
+governo.it
+giustizia.it
+difesa.it
+interno.it
+mef.gov.it
+mise.gov.it
+salute.gov.it
+istruzione.it
+esteri.it
+istat.it
+bancaditalia.it
+consob.it
+
+# Portugal (PT)
+gov.pt
+parlamento.pt
+presidencia.pt
+tribunalconstitucional.pt
+policiajudiciaria.pt
+psp.pt
+gnr.pt
+irct.pt
+at.gov.pt
+ine.pt
+bportugal.pt
+
+# Austria (AT)
+gv.at
+parlament.gv.at
+bka.gv.at
+bmi.gv.at
+bmlv.gv.at
+bmf.gv.at
+bmeia.gv.at
+bmbwf.gv.at
+justiz.gv.at
+statistik.at
+oenb.at
+
+# Switzerland (CH)
+admin.ch
+parlament.ch
+bundesgericht.ch
+fedpol.admin.ch
+eda.admin.ch
+ejpd.admin.ch
+vbs.admin.ch
+eda.admin.ch
+bfs.admin.ch
+snb.ch
+finma.ch
+
+# Poland (PL)
+gov.pl
+sejm.gov.pl
+senat.gov.pl
+president.pl
+trybunal.gov.pl
+policja.gov.pl
+bip.gov.pl
+stat.gov.pl
+nbp.pl
+knf.gov.pl
+
+# Czech Republic (CZ)
+gov.cz
+psp.cz
+senat.cz
+hrad.cz
+nssoud.cz
+policie.cz
+financnisprava.cz
+czso.cz
+cnb.cz
+
+# Sweden - additional agencies
+riksrevisionen.se
+justitieombudsmannen.se
+ombud.se
+
+# Ireland (IE)
+gov.ie
+oireachtas.ie
+president.ie
+courts.ie
+garda.ie
+revenue.ie
+cso.ie
+centralbank.ie
+
+# Greece (GR)
+gov.gr
+hellenicparliament.gr
+presidency.gr
+ypes.gr
+mod.military.gr
+statistics.gr
+bankofgreece.gr
+
+# Hungary (HU)
+gov.hu
+parlament.hu
+kuria-birosag.hu
+alkotmanybirosag.hu
+ksh.hu
+mnb.hu
+
+# Romania (RO)
+gov.ro
+cdep.ro
+senat.ro
+presidency.ro
+just.ro
+politiaromana.ro
+insse.ro
+bnr.ro
+
+# Bulgaria (BG)
+gov.bg
+parliament.bg
+president.bg
+mvr.bg
+nap.bg
+nsi.bg
+bnb.bg
+
+# Croatia (HR)
+gov.hr
+sabor.hr
+predsjednik.hr
+vsrh.hr
+mup.hr
+porezna-uprava.gov.hr
+dzs.hr
+hnb.hr
+
+# Slovakia (SK)
+gov.sk
+nrsr.sk
+president.sk
+uksud.sk
+minv.sk
+financnasprava.sk
+statistics.sk
+nbs.sk
+
+# Slovenia (SI)
+gov.si
+dz-rs.si
+ds-rs.si
+up-rs.si
+us-rs.si
+policija.si
+fu.gov.si
+stat.si
+bsi.si
+
+# Estonia (EE)
+gov.ee
+riigikogu.ee
+president.ee
+riigikohus.ee
+politsei.ee
+emta.ee
+stat.ee
+eestipank.ee
+
+# Latvia (LV)
+gov.lv
+saeima.lv
+president.lv
+satv.tiesa.lv
+vp.gov.lv
+vid.gov.lv
+csb.gov.lv
+bank.lv
+
+# Lithuania (LT)
+gov.lt
+lrs.lt
+president.lt
+lat.lt
+policija.lt
+vmi.lt
+stat.gov.lt
+lb.lt
+
+# ============================================================
+# ENGLISH-SPEAKING COUNTRIES
+# ============================================================
+
+# United States (US)
+whitehouse.gov
+congress.gov
+senate.gov
+house.gov
+supremecourt.gov
+state.gov
+defense.gov
+justice.gov
+dhs.gov
+treasury.gov
+hhs.gov
+irs.gov
+fbi.gov
+cia.gov
+nsa.gov
+epa.gov
+fda.gov
+cdc.gov
+nih.gov
+nasa.gov
+usps.com
+usa.gov
+data.gov
+
+# Canada (CA)
+canada.ca
+gc.ca
+parl.gc.ca
+justice.gc.ca
+rcmp-grc.gc.ca
+forces.gc.ca
+cra-arc.gc.ca
+statcan.gc.ca
+bankofcanada.ca
+
+# Australia (AU)
+gov.au
+aph.gov.au
+pm.gov.au
+adf.gov.au
+afp.gov.au
+ato.gov.au
+abs.gov.au
+rba.gov.au
+asic.gov.au
+
+# New Zealand (NZ)
+govt.nz
+parliament.nz
+dpmc.govt.nz
+nzdf.mil.nz
+police.govt.nz
+ird.govt.nz
+stats.govt.nz
+rbnz.govt.nz
+
+# ============================================================
+# REST OF THE WORLD (selected major countries)
+# ============================================================
+
+# Brazil (BR)
+gov.br
+camara.leg.br
+senado.leg.br
+planalto.gov.br
+stf.jus.br
+receita.fazenda.gov.br
+ibge.gov.br
+bcb.gov.br
+
+# Argentina (AR)
+gob.ar
+congreso.gob.ar
+presidencia.gob.ar
+mjus.gob.ar
+afip.gob.ar
+indec.gob.ar
+bcra.gob.ar
+
+# Mexico (MX)
+gob.mx
+diputados.gob.mx
+senado.gob.mx
+presidencia.gob.mx
+sat.gob.mx
+inegi.org.mx
+banxico.org.mx
+
+# Japan (JP)
+go.jp
+cao.go.jp
+kantei.go.jp
+moj.go.jp
+mofa.go.jp
+mod.go.jp
+npa.go.jp
+mof.go.jp
+stat.go.jp
+boj.or.jp
+
+# China (CN)
+gov.cn
+npc.gov.cn
+gov.hk
+gov.mo
+
+# India (IN)
+gov.in
+parliament.nic.in
+presidentofindia.gov.in
+supremecourtofindia.nic.in
+mha.gov.in
+mod.gov.in
+mof.gov.in
+incometax.gov.in
+mospi.gov.in
+rbi.org.in
+
+# South Korea (KR)
+go.kr
+assembly.go.kr
+president.go.kr
+korea.go.kr
+police.go.kr
+nts.go.kr
+kostat.go.kr
+bok.or.kr
+
+# Russia (RU)
+gov.ru
+duma.gov.ru
+council.gov.ru
+kremlin.ru
+government.ru
+mil.ru
+mvd.ru
+fsb.ru
+nalog.gov.ru
+gks.ru
+cbr.ru
+
+# Turkey (TR)
+gov.tr
+tbmm.gov.tr
+cumhurbaskanligi.gov.tr
+jandarma.gov.tr
+jandarma.gov.tr
+gib.gov.tr
+tuik.gov.tr
+tcmb.gov.tr
+
+# Israel (IL)
+gov.il
+knesset.gov.il
+president.gov.il
+idf.il
+mod.gov.il
+taxes.gov.il
+cbs.gov.il
+boi.org.il
+
+# Saudi Arabia (SA)
+gov.sa
+شبكة.السعودية
+
+# United Arab Emirates (AE)
+gov.ae
+govu.ae
+mof.gov.ae
+u.ae
+
+# South Africa (ZA)
+gov.za
+parliament.gov.za
+presidency.gov.za
+sandf.mil.za
+sars.gov.za
+statssa.gov.za
+resbank.co.za
+
+# Egypt (EG)
+gov.eg
+parliament.gov.eg
+presidency.eg
+mod.gov.eg
+
+# Nigeria (NG)
+gov.ng
+nassnig.org
+aso.rock.gov.ng
+efcc.gov.ng
+nigerianstat.gov.ng
+cbn.gov.ng
+
+# Kenya (KE)
+go.ke
+parliament.go.ke
+president.go.ke
+nationalpolice.go.ke
+kra.go.ke
+knbs.or.ke
+centralbank.go.ke
+
+# ============================================================
+# INTERNATIONAL ORGANIZATIONS
+# ============================================================
+
+un.org
+who.int
+oecd.org
+imf.org
+worldbank.org
+wto.org
+nato.int
+ec.europa.eu
+europarl.europa.eu
+consilium.europa.eu
+eur-lex.europa.eu
+eeas.europa.eu
+europol.europa.eu
+eurojust.europa.eu
+ecb.europa.eu
+eba.europa.eu
+efsa.europa.eu
+ema.europa.eu
